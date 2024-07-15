@@ -1,5 +1,3 @@
-# Sprint Review 1
-
 ### 回顾
 
 按照 Sprint Planning 1 的内容，我们在本周四（2024年7月11日）之前需要完成以下任务：
