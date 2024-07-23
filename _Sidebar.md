@@ -1,7 +1,7 @@
 ## Catalog
 
 ### Project Requirements Analysis Document
-- [Requirements Analysis](https://github.com/Jinbao2333/SEProject2024/wiki/PRAD)
+- [Requirements Analysis](https://github.com/Jinbao2333/SEProject2024/wiki/Project Requirements Analysis Document)
 
 ### Sprint 1
 - [Sprint Planning 1](https://github.com/Jinbao2333/SEProject2024/wiki/Sprint-Planning-1)
